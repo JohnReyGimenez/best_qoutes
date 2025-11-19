@@ -1,0 +1,16 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    rack (2.2.21)
+    ruby_on_fails (0.0.1)
+      rack (~> 2.2)
+
+PLATFORMS
+  ruby
+  x86_64-linux
+
+DEPENDENCIES
+  ruby_on_fails
+
+BUNDLED WITH
+   2.7.2
