@@ -6,4 +6,3 @@ module BestQuotes
   class Application < RubyOnFails::Application
   end
 end
-
